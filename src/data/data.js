@@ -105,7 +105,7 @@ export const experience = [
   {
     company: "CyberLink",
     position: "Software Engineer",
-    period: "10/2024 - Present",
+    period: "10/2024 - 07/2026",
     description: [
       "Delivered generative AI creative tools and SEO-driven product features for MyEdit and MyEdit Business, a platform serving 10M+ creators and approximately 140K weekly users.",
       "Initiated and led an AI-assisted automated testing system with the QE team, integrating it into CI/CD and reducing project delivery from 6 months to 1 month.",
@@ -283,7 +283,7 @@ export const projects = [
   {
     id: 1,
     title: "MyEdit",
-    period: "2024 - Present",
+    period: "2024 - 2026",
     description: [
       "Developed **generative AI image, audio, and video tools** for MyEdit, including Magic Designer, Podcast Studio, and Video Editor.",
       "Led an **AI-assisted testing system with the QE team**, integrated into CI/CD, reducing project delivery from **6 months to 1 month**.",
@@ -435,7 +435,7 @@ export const projects = [
   {
     id: 11,
     title: "MyEdit Business",
-    period: "2024 - Present",
+    period: "2024 - 2026",
     description: [
       "**Developed and implemented core features** for MyEdit Business, the commercial-licensed tier of MyEdit's AI creative suite (image, audio, video) tailored for teams and business workflows.",
       "**Prioritized a strong UI/UX focus** using React to deliver a professional, seamless experience optimized for commercial use cases and conversion.",

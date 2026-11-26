@@ -10,7 +10,7 @@ Welcome to my personal website repository! This is where I showcase my professio
 
 ## About Me
 
-I'm a software engineer at CyberLink, where I develop core features for MyEdit image, audio, and video projects. My work focuses on delivering professional performance with smooth user experiences using React.
+I was a software engineer at CyberLink (10/2024 – 07/2026), where I developed core features for MyEdit image, audio, and video projects, focusing on professional performance and smooth user experiences with React.
 
 Beyond coding, I'm also a baking enthusiast - I founded [BonBunny Pastry Studio](https://bonbunny.vercel.app/), combining my love for technology and home baking.
 

@@ -59,7 +59,7 @@ export default function Home() {
           <div className="text-center lg:text-left">
             <p className="mb-4 text-[11px] font-medium uppercase tracking-[0.18em] text-rose-600">AI-Native Software Engineer</p>
             <h1 id="home-title" className="font-display text-4xl leading-[1.1] text-stone-900 sm:text-5xl lg:text-[3.25rem]">{personalInfo.name}</h1>
-            <p className="mx-auto mt-5 max-w-lg text-[15px] leading-7 text-stone-600 lg:mx-0 md:text-base md:leading-8">I build AI products and reliable production systems. From creative tools used by 10M+ creators at CyberLink to the brand I run, I turn ideas into useful, thoughtful experiences.</p>
+            <p className="mx-auto mt-5 max-w-lg text-[15px] leading-7 text-stone-600 lg:mx-0 md:text-base md:leading-8">I build AI products and reliable production systems. From creative tools I built for 10M+ creators at CyberLink to the brand I run, I turn ideas into useful, thoughtful experiences.</p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
               <Link href="/portfolio" className="inline-flex min-h-11 items-center gap-2 rounded-full bg-rose-500 px-5 text-sm font-medium text-white transition-colors hover:bg-rose-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rose-400">View projects <span aria-hidden="true">→</span></Link>
               <a href="/YuChen_Liu_Resume.pdf" download="YuChen_Liu_Resume.pdf" className="inline-flex min-h-11 items-center gap-2 rounded-full px-4 text-sm text-stone-600 transition-colors hover:bg-white hover:text-rose-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rose-400">Download resume <span aria-hidden="true">↓</span></a>
@@ -88,7 +88,7 @@ export default function Home() {
                 id: "myedit-suite",
                 title: "MyEdit & MyEdit Business",
                 role: "Product Engineering",
-                summary: "Building AI image, audio, and video experiences for individual creators and business teams at CyberLink.",
+                summary: "Built AI image, audio, and video experiences for individual creators and business teams at CyberLink (2024 – 2026).",
                 outcome: "10M+ creators · reporting effort cut by 86%",
                 image: projects.find((project) => project.id === 1).image,
                 tags: ["React", "Node.js", "UI/UX"],

@@ -38,7 +38,7 @@ const approaches = [
   ["Work across disciplines", "I connect technical decisions with product, design, marketing, and QE."],
 ];
 const chapters = [
-  { number: "01", label: "PRODUCT ENGINEERING · CYBERLINK", title: "Making creative tools useful.", body: "At CyberLink, I work on MyEdit and MyEdit Business, bringing AI image, audio, and video tools into usable product experiences. My work spans editing interfaces, subscription and purchase workflows, API integration, and analytics.", detail: "I also coordinate AT work across the two products with Engineering and QE, alongside my work on AI-assisted testing and reporting automation.", facts: [["10M+", "creators on the products"], ["6 → 1 mo", "delivery with AI-assisted testing"], ["86%", "less reporting effort"]], tags: ["React", "API integration", "Cross-team delivery"], href: "https://myedit.online/en", link: "Explore MyEdit" },
+  { number: "01", label: "PRODUCT ENGINEERING · CYBERLINK", title: "Making creative tools useful.", body: "From 2024 to 2026 at CyberLink, I worked on MyEdit and MyEdit Business, bringing AI image, audio, and video tools into usable product experiences. My work spanned editing interfaces, subscription and purchase workflows, API integration, and analytics.", detail: "I also coordinated AT work across the two products with Engineering and QE, alongside my work on AI-assisted testing and reporting automation.", facts: [["10M+", "creators on the products"], ["6 → 1 mo", "delivery with AI-assisted testing"], ["86%", "less reporting effort"]], tags: ["React", "API integration", "Cross-team delivery"], href: "https://myedit.online/en", link: "Explore MyEdit" },
   { number: "02", label: "INDEPENDENT BUILDING · HOLLY WORLD", title: "Owning what happens after launch.", body: "Building and operating Holly World brings me closer to the full life of a product: a multilingual catalog, day-to-day operations, search visibility, and reliable releases.", detail: "It is where I put AI-assisted development into practice, with project rules, automated validation, deployment checks, and rollback.", facts: [["5", "languages"], ["7", "CI validators"], ["12×", "search clicks in 28 days"]], tags: ["Product ownership", "AI-assisted development", "Operations"], href: "/projects/holly-world-ecommerce", link: "Inside Holly World" },
   { number: "03", label: "RESEARCH · SDN & SRv6", title: "Understanding how systems recover.", body: "My research explored adaptive path selection in SDN-based SRv6 networks. It gave me a way to think about resilience: how a system responds when its expected path is no longer available.", detail: "I turned that research into an interactive dashboard, so the routing and recovery process can be explored rather than only read about.", facts: [["PROA", "adaptive path selection"], ["ACIIDS 2026", "published paper"], ["Live demo", "interactive dashboard"]], tags: ["Network resilience", "Research", "Visualization"], href: "/srv6-proa", link: "Try the routing demo" },
 ];
@@ -52,8 +52,8 @@ export default function AboutPage() {
           <p className="section-label mb-4">A little about me</p>
           <h1 className={`font-display ${styles.title}`}>Hi, I’m Cindy.</h1>
           <p className="mt-4 max-w-xl text-base leading-8 text-stone-600">I’m a software engineer who enjoys turning complicated ideas into things people can use.</p>
-          <p className="mt-3 max-w-xl text-sm leading-7 text-stone-500">I build AI products at CyberLink, run Holly World, and explore resilient networks through research. Across these different settings, I care about how things work — and how they feel to the people using them.</p>
-          <p className="mt-5 text-xs leading-6 text-stone-500">Taipei, Taiwan · Open to opportunities in Taiwan &amp; remote</p>
+          <p className="mt-3 max-w-xl text-sm leading-7 text-stone-500">I built AI products at CyberLink, run Holly World, and explore resilient networks through research. Across these different settings, I care about how things work — and how they feel to the people using them.</p>
+          <p className="mt-5 text-xs leading-6 text-stone-500">Taipei, Taiwan</p>
         </div>
         <aside aria-label="Professional profile" className={styles.profile}>
           <div className="flex items-center gap-3">
@@ -64,8 +64,7 @@ export default function AboutPage() {
           <p className="mt-2 text-[11px] text-stone-500">Taipei, Taiwan</p>
           <div className={styles.profileLinks}>
             {[
-              { title: "Personal GitHub", href: "https://github.com/yuchen-land", icon: "M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 00-1-3c3-.3 6-1.5 6-6a5 5 0 00-1.5-3.5 4.5 4.5 0 000-3.5s-1.5-.5-4 1a13 13 0 00-7 0c-2.5-1.5-4-1-4-1a4.5 4.5 0 000 3.5A5 5 0 002 9c0 4.5 3 5.7 6 6a3.5 3.5 0 00-1 3v4" },
-              { title: "Work GitHub", href: "https://github.com/cindyliu-dev", icon: "M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 00-1-3c3-.3 6-1.5 6-6a5 5 0 00-1.5-3.5 4.5 4.5 0 000-3.5s-1.5-.5-4 1a13 13 0 00-7 0c-2.5-1.5-4-1-4-1a4.5 4.5 0 000 3.5A5 5 0 002 9c0 4.5 3 5.7 6 6a3.5 3.5 0 00-1 3v4" },
+              { title: "GitHub", href: "https://github.com/yuchen-land", icon: "M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 00-1-3c3-.3 6-1.5 6-6a5 5 0 00-1.5-3.5 4.5 4.5 0 000-3.5s-1.5-.5-4 1a13 13 0 00-7 0c-2.5-1.5-4-1-4-1a4.5 4.5 0 000 3.5A5 5 0 002 9c0 4.5 3 5.7 6 6a3.5 3.5 0 00-1 3v4" },
               { title: "LinkedIn", href: "https://www.linkedin.com/in/yuchenliu0401/", icon: "M4 9v11M4 4v.5M10 20V9h4v2c1-3 6-3 6 2v7" },
             ].map(item => <a key={item.title} href={item.href} target="_blank" rel="noopener noreferrer" className={styles.profileLink}>
               <svg aria-hidden="true" className="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d={item.icon} /></svg>
@@ -119,7 +118,6 @@ export default function AboutPage() {
             <Link href={chapter.href} className="mt-2 inline-flex min-h-11 items-center gap-2 text-xs font-medium text-rose-600 hover:text-rose-700">{chapter.link}<span aria-hidden="true">→</span></Link>
             {chapter.number === "01" && <a href="https://business.myedit.online/" target="_blank" rel="noopener noreferrer" className="ml-4 inline-flex min-h-11 items-center gap-2 text-xs font-medium text-rose-600 hover:text-rose-700">MyEdit Business <span aria-hidden="true">↗</span></a>}
             {chapter.number === "02" && <a href="https://www.holly-world.com.tw/" target="_blank" rel="noopener noreferrer" className="ml-4 inline-flex min-h-11 items-center gap-2 text-xs font-medium text-rose-600 hover:text-rose-700">Live site <span aria-hidden="true">↗</span></a>}
-            {chapter.number === "01" && <a href="https://github.com/cindyliu-dev" target="_blank" rel="noopener noreferrer" className="ml-4 inline-flex min-h-11 items-center gap-2 text-xs font-medium text-stone-600 hover:text-rose-600">Work GitHub <span aria-hidden="true">↗</span></a>}
           </div>
           <div className="min-w-0 md:col-span-2"><WebsiteScreenshots chapter={chapter.number} /></div>
         </article>)}
